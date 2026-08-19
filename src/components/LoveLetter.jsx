@@ -43,8 +43,8 @@ function LetterTab() {
           width: 36, height: 12, background: 'rgba(122,154,96,0.4)',
           borderRadius: 2, backdropFilter: 'blur(4px)', zIndex: 10
         }} />
-        <img src="/felicia 5.jpeg" alt="Felicia" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          onError={(e) => { e.target.src = '/felicia 5.jpeg'; }} />
+        <img src="/niswa 10.jpeg" alt="Niswaa" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          onError={(e) => { e.target.src = '/niswa 10.jpeg'; }} />
       </div>
 
       {/* Opening Badge Header */}
@@ -57,7 +57,7 @@ function LetterTab() {
         }}>
           <Sparkles size={13} color="#2563eb" />
           <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
-            HAPPY 15TH BIRTHDAY, FELICIA 🌸✨
+            HAPPY 15TH BIRTHDAY, NISWAA 🌸✨
           </span>
         </div>
 
@@ -66,33 +66,28 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#1e40af',
           lineHeight: 1.2, margin: '4px 0 10px 0'
         }}>
-          Dearest Felicia,
+          Dearest Awaa (Niswaa),
         </h3>
       </div>
 
       {/* Header Greeting */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 700, color: '#1e40af', fontSize: '0.92rem' }}>
-        happy birthday yaa sayanggg 🥳❤️
+        happy level up day, awaaa!! 🥳❤️
       </p>
 
       {/* Paragraph 1 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px' }}>
-        hari ini hari yang spesial banget buat kamu, aku mau jadi salah satu orang yang ngucapin selamat ulang tahun ke kamu. semoga diumur kamu yang sekarang, semua hal baik yang kamu harapin bisa pelan-pelan tercapai. semoga kamu selalu dikasi kesehatan, kebahagiaan, dimudahin dalam segala urusan, dan selalu dikelilingi orang-orang yang sayang sama kamu.
+        make a wish for u b'day! tahun ini umur kamu bertambah satu tahun dan jatah hidup kamu berkurang satu tahun juga, semoga kamu sehat selalu, kmu skrg makin dewasa, dan apapun yang kamu inginkan bisa terjadi dan terlaksana dengan lancar.
       </p>
 
       {/* Paragraph 2 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        kirain dulu kita bakal jadi temen biasa, kenal secara singkat trus asing lagi. tapi ternyata lebih dari itu, jujur ga nyangka bakal dikabulin doa aku pengen punya cewe orang jawa, kenapa pengen orang jawa? karna kalo lebaran bisa mudik jauh. tapi jangan mikir kejauhan dulu deng, yang terpenting fokus dulu sana cita-cita kita, nanti juga pasti ada jalannya.
+        terimakasih udh sekuat ini dan bertahan hidup, banyak hal yang sudah kmu laluin dan masih bnyk hal yng blm km laluin. semakin kamu dewasa semkin bnyk juga rintangannya but its okayy karna masih bnyk orang yg sayang sma kmu. apapun susahnya, apapun sedihnya, apapun senangnya kamu nikmatin dn bersyukur. semoga banyak kebahagiaan yang kembali dari hari ini.
       </p>
 
       {/* Paragraph 3 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        dulu juga hidup aku udah ditahap hampa banget tauu, gaada yang nemenin aku, gaada tempat buat cerita, buat yappink. jadi mikir kayanya enak ya ditemenin satu cewe, dan ternyata sekarang cewenya itu kamu. sebenernya dulu ada beberapa temen mabar aku, tapi kalo takdirnya sama kamu ya mau gimanapun tetep bakal sama kamu.
-      </p>
-
-      {/* Paragraph 4 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        aku juga mau bilang makasi banyak karena sampe sekarang kamu masi ada dihidup aku. makasi udah mau nerima aku yang banyak kurangnya ini. makasi juga udah nemenin aku, udah sabar ngadepin sifat aku, udah mau dengerin cerita aku, dan udah jadi seseorang yang bisa bikin hari-hari aku jadi lebih berwarna.
+        semoga semua harapan yg diinginkan menjadi kenyataan. semoga akan ada banyak kebahagiaan yang datang ke dalam hidupmu dan semoga harimu jauh lebih menyenangkan sesuai dengan harapanmu.
       </p>
 
       {/* 🌟 Romantic Quote Highlight Box */}
@@ -116,29 +111,19 @@ function LetterTab() {
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "mungkin aku belum selalu bisa jadi orang yang paling baik buat kamu, kadang masi suka bikin kesel, kadang bikin kamu kepikiran, atau mungkin ada sikap aku yang ga sadar bikin kamu sedih. maafin aku yaa kalo selama ini masi banyak kurangnya."
+            "sekali lagi selamat ulang tahun awaaa cantikkk, terimakasih sudah menjadi kuat selama ini walaupun awalnya dikuat2in aj dan slnjutnya harus slalu kuat, ceria dan bahagia yaa!! 🌷✨"
           </p>
         </div>
       </div>
 
+      {/* Paragraph 4 */}
+      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
+        semoga dengan bertambahnya usiamu, semakin sempurna juga imanmu, rajin ibadahnya, selalu diberi kesehatan sama yang mahakuasa, panjang umur, selalu bahagia, berbakti terus sama orangtua, serta segala doa dan cita cita yang kamu inginkan bisa terwujud dan dimudahkan dalam segala urusan. Aamiin.
+      </p>
+
       {/* Paragraph 5 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        aku berharap diumur kamu yang sekarang, kamu bisa jadi versi diri kamu yang lebih bahagia. jangan terlalu sering mikirin hal-hal yang bikin kamu sedih, jangan terlalu keras sama diri sendiri juga. kalo ada masalah, jangan ngerasa harus ngadepin semuanya sendirian. aku mungkin gak selalu punya solusi buat semuanya, tapi kalau kamu butuh tempat cerita, aku bakal berusaha buat dengerin kamu.
-      </p>
-
-      {/* Paragraph 6 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        semoga apa yang kamu cita-citain bisa tercapai semuanya. semoga sekolahnya lancar, urusannya dimudahin, sama apapun yang lagi kamu perjuangin sekarang nantinya bisa bikin kamu bangga sama diri kamu sendiri. aku pengen liat kamu berhasil dan bahagia, bukan cuma sekarang tapi sampai nanti nanti.
-      </p>
-
-      {/* Paragraph 7 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        satu lagi, semoga hubungan kita juga bisa terus jadi lebih baik. aku gak janji hubungan kita bakal selalu sempurna, karena pasti bakal ada salah paham, berantem, atau beda pendapat. tapi aku harap setiap ada masalah kita bisa sama-sama belajar, bukan malah diem-dieman. aku masi pengen bikin banyak kenangan sama kamu, ketawa bareng, cerita hal random, saling support, dan ngelewatin banyak hal bareng-bareng.
-      </p>
-
-      {/* Paragraph 8 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        pokoknya sekali lagi selamat ulang tahun yaa sayang. semoga hari ini kamu bisa seneng banget, jangan lupa senyum juga. makasi udah lahir, makasi udah hadir dihidup aku. aku bersyukur bisa kenal dan punya kamu sampai sekarang. semoga tahun ini jadi salah satu tahun terbaik buat kamu. semoga semua doa baik balik lagi ke kamu berkali-kali lipat. jangan lupa bahagia yaa, karena kamu pantas buat bahagiaa. ❤️
+        yeyeyy sekarang awaa ulang tahun sayangg, sekarang kamu semakin dewasa yang dimana kamu pasti tau yang terbaik maupun yang gak buat diri awaa. aku selalu bersyukur bisa ada dan nemenin kamu sampai sekarang. jangan pernah lupa kalau kamu sangat berharga. ❤️
       </p>
 
       {/* Handwritten Sign-Off Card */}
@@ -153,20 +138,20 @@ function LetterTab() {
           fontFamily: 'var(--font-cute)', fontSize: '0.95rem', color: '#dc2626',
           fontWeight: 700, marginBottom: 4
         }}>
-          happy birthday, sayanggg. i love youu 🫶❤️
+          happy birthday, awaaa sayanggg. i love youu 🫶❤️
         </p>
         <p style={{
           fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Selamat Ulang Tahun yang ke-15, Felicia 🌸✨
+          Selamat Ulang Tahun yang ke-15, Niswaa 🌸✨
         </p>
       </div>
     </div>
   );
 }
 
-// ─── ✨ Tab 2: Impian & Harapan Content ───
+// ─── ✨ Tab 2: Impian & Harapan Content (Untuk Sahabat) ───
 function ImpianTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -186,31 +171,31 @@ function ImpianTab() {
 
   const dreams = [
     {
-      icon: '✈️',
-      badge: 'DREAM 01',
-      title: 'Closing The Distance',
-      text: 'Bisa segera ketemu, ngobrol langsung tanpa terhalang layar HP, dan jalan-jalan bareng menghabiskan waktu tanpa perlu buru-buru bilang pamit.',
+      icon: '🌱',
+      badge: 'HARAPAN 01',
+      title: 'Tumbuh & Sukses Bareng',
+      text: 'Semoga persahabatan kita makin awet dan kompak. Kita bisa saling support dalam proses pendewasaan, saling ingetin kebaikan, dan tumbuh jadi pribadi yang makin hebat bersama.',
       gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
     },
     {
       icon: '🌟',
-      badge: 'DREAM 02',
-      title: 'Endless Support From Afar',
-      text: 'Meskipun jauh, aku bakal selalu ada buat dengerin cerita kamu, dukung setiap langkah, sekolah, dan impian Felicia. You will never walk alone.',
+      badge: 'HARAPAN 02',
+      title: 'Selalu Jadi Tempat Cerita',
+      text: 'Kalo dunia lagi capek atau ada masalah yang bikin pusing, jangan sungkan cerita yaa. Kapan pun Awaa butuh teman ngobrol, curhat, atau ketawa bareng, aku bakal selalu ada buat kamu.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(220,252,231,0.4))',
     },
     {
       icon: '📸',
-      badge: 'DREAM 03',
-      title: 'Creating Real Memories',
-      text: 'Bikin momen-momen manis baru di dunia nyata, foto bareng tanpa dipisah sinyal, dan merayakan ultah selanjutnya berdampingan.',
+      badge: 'HARAPAN 03',
+      title: 'Bikin Kenangan Seru Lebih Banyak',
+      text: 'Semoga kita punya lebih banyak momen seru bareng, jalan-jalan, bikin cerita-cerita lucu yang berkesan, dan tetap bisa ngerayain ulang tahun tahun-tahun berikutnya berdampingan.',
       gradient: 'linear-gradient(135deg, rgba(122,154,96,0.2), rgba(224,242,254,0.4))',
     },
     {
-      icon: '💍',
-      badge: 'DREAM 04',
-      title: 'Building Our Forever',
-      text: 'Merawat komitmen, kehangatan, dan rasa percaya ini dengan kuat sampai waktu membawa kita pada masa depan yang indah bersama.',
+      icon: '🎓',
+      badge: 'HARAPAN 04',
+      title: 'Semua Impian Terwujud Nyata',
+      text: 'Semoga sekolah Awaa lancar, segala urusannya dipermudah, dan semua mimpi serta cita-cita yang sering kamu harapkan bisa tercapai satu per satu dengan membanggakan.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(163,201,133,0.35))',
     },
   ];
@@ -227,7 +212,7 @@ function ImpianTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
           lineHeight: 1.2
-        }}>Harapan & Masa Depan 🌿</h4>
+        }}>Harapan Untuk Sahabat 🌿</h4>
       </div>
 
       {dreams.map((item, i) => (
@@ -283,7 +268,7 @@ function ImpianTab() {
   );
 }
 
-// ─── 🎁 Tab 3: Doa & Pesan Birthday Wishes ───
+// ─── 🎁 Tab 3: Doa & Pesan Birthday Wishes (Untuk Sahabat) ───
 function WishesTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -313,16 +298,16 @@ function WishesTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
           lineHeight: 1.2
-        }}>Birthday Wishes & Prayers ✨</h4>
+        }}>Doa & Harapan Sahabat ✨</h4>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         {[
-          <span>Semoga di usiamu yang ke-15 ini, Felicia selalu diberikan kesehatan, kelancaran sekolah & urusan, dan perlindungan di mana pun kamu berada. 🤲🏻💖</span>,
-          <span>May your days be filled with endless joy and peace, and may the distance never fade that sweet, beautiful smile of yours! ✨</span>,
-          <span>Semoga kita selalu saling support, belajar bareng dalam setiap masalah, dan menjaga ikatan hubungan kita setiap harinya. 🌸</span>,
-          <span>Semoga semua cita-cita dan harapan Felicia di umur 15 tahun ini bisa tercapai satu per satu. 🥂</span>,
-          <span>Makasi udah lahir dan hadir di hidup aku. Happy 15th Birthday, sayanggg! 🎂🎁💝</span>
+          <span>Semoga dengan bertambahnya usiamu, semakin sempurna imanmu, semakin rajin dan istiqomah ibadahnya, serta selalu dalam lindungan dan keberkahan-Nya. 🤲🏻💖</span>,
+          <span>Semoga selalu diberi kesehatan sama yang Mahakuasa, panjang umur, dijauhkan dari hal buruk, dan harimu selalu penuh kebahagiaan serta senyum manis! ✨</span>,
+          <span>Semoga Awaa selalu bahagia, berbakti terus sama orang tua, dan tetap menjadi pribadi yang kuat, ceria, dan selalu menyinari sekitarmu. 🌸</span>,
+          <span>Semoga sekolahnya lancar, dimudahkan segala urusan, serta segala doa dan cita-cita yang kamu impikan bisa terwujud nyata. Aamiin. 🎓</span>,
+          <span>Terimakasih sudah menjadi sahabat yang baik dan sekuat ini sampai sekarang. Happy 15th Birthday, Awaa cantik! Stay strong & happy always! 🎂🎁🌷</span>
         ].map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
             display: 'flex', gap: 12, alignItems: 'flex-start',
@@ -421,7 +406,7 @@ export default function LoveLetter({ onNext }) {
           }}>Surat Ulang Tahun</h2>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb', fontWeight: 600,
-          }}>Untuk Felicia 🌸✨</p>
+          }}>Untuk Niswaa (Awaa) 🌸✨</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
@@ -447,10 +432,10 @@ export default function LoveLetter({ onNext }) {
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#1e40af',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, Felicia! 🎂✨</h1>
+            }}>Happy Birthday, Niswaa! 🎂✨</h1>
             <p style={{
               fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#4a6b34', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik di usiamu yang ke-15 🌿</p>
+            }}>Pesan hangat dan doa terbaik untuk Awaa di usiamu yang ke-15 🌿</p>
           </div>
 
           {/* Navigation */}
@@ -482,3 +467,4 @@ export default function LoveLetter({ onNext }) {
     </div>
   );
 }
+

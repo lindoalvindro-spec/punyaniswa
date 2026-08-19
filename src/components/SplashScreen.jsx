@@ -132,16 +132,16 @@ export default function SplashScreen({ onStart }) {
       display: 'flex', flexDirection: 'column', alignItems: 'center',
       justifyContent: 'center', overflow: 'hidden', padding: '16px 0',
     }}>
-      {/* Background Hero Photo (felicia 1.jpeg) */}
+      {/* Background Hero Photo (niswa 7.jpeg) */}
       <img
         ref={photoRef}
-        src="/felicia 1.jpeg"
-        alt="Happy Birthday Felicia"
+        src="/niswa 7.jpeg"
+        alt="Happy Birthday Niswaa"
         style={{
           position: 'absolute', inset: 0, width: '100%', height: '100%',
           objectFit: 'cover', opacity: 0,
         }}
-        onError={(e) => { e.target.src = '/felicia 1.jpeg'; }}
+        onError={(e) => { e.target.src = '/niswa 7.jpeg'; }}
       />
 
       {/* Luxury Dark Gradient Overlay for Maximum Readability */}
@@ -213,13 +213,13 @@ export default function SplashScreen({ onStart }) {
           Special Exhibition Dedicated To
         </p>
 
-        {/* Main Title: Felicia */}
+        {/* Main Title: Niswaa */}
         <h1 ref={line2Ref} style={{
           fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#fff',
           lineHeight: 1.15, marginBottom: 10, opacity: 0,
           textShadow: '0 4px 20px rgba(59, 130, 246, 0.7), 0 0 35px rgba(122, 154, 96, 0.5)',
         }}>
-          Felicia
+          Niswaa
         </h1>
 
         {/* Birthday Wish Box & Tagline */}
@@ -230,7 +230,7 @@ export default function SplashScreen({ onStart }) {
               color: '#dcfce7', margin: 0, lineHeight: 1.3,
               textShadow: '0 2px 10px rgba(0,0,0,0.5)',
             }}>
-              "Selamat Ulang Tahun yang ke-15, Felicia" 🌸✨
+              "Selamat Ulang Tahun yang ke-15, Awaa Cantik" 🌸✨
             </p>
           </div>
 

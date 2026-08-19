@@ -151,16 +151,26 @@ export default function FlowerScreen({ onRestart }) {
             ref={bouquetRef}
             style={{
               width: landscapeMode ? '42%' : '100%',
-              display: 'flex', justifyContent: 'center', alignItems: 'center',
+              display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center',
               position: 'relative',
             }}
           >
+            {/* Niswa 9 photo badge at final stage */}
+            <div style={{
+              width: 80, height: 80, borderRadius: '50%', overflow: 'hidden',
+              border: '3px solid #ffffff', boxShadow: '0 8px 24px rgba(59,130,246,0.3)',
+              marginBottom: -16, zIndex: 6, position: 'relative'
+            }}>
+              <img src="/niswa 9.jpeg" alt="Awaa" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                onError={(e) => { e.target.src = '/niswa 9.jpeg'; }} />
+            </div>
+
             <img
               src="/bucket%20bunga%202%20no%20bg.png"
-              alt="Flowers for my Pretty Girl"
+              alt="Flowers for Niswaa"
               style={{
                 width: '100%',
-                maxWidth: landscapeMode ? '180px' : '220px',
+                maxWidth: landscapeMode ? '180px' : '210px',
                 height: 'auto',
                 objectFit: 'contain',
                 filter: 'drop-shadow(0 12px 28px rgba(200, 59, 100, 0.28))',
@@ -198,7 +208,7 @@ export default function FlowerScreen({ onRestart }) {
                 letterSpacing: '-0.5px',
                 textShadow: '0 2px 10px rgba(59, 130, 246, 0.2)',
               }}>
-                Felicia 🌸✨
+                Niswaa (Awaa) 🌸✨
               </h2>
             </div>
 
@@ -215,7 +225,7 @@ export default function FlowerScreen({ onRestart }) {
               textAlign: 'left',
             }}>
               <p style={{ marginBottom: 12, fontWeight: 500 }}>
-                Selamat ulang tahun yang ke-15 yaa sayang. Semoga di usia yang baru ini, kamu senantiasa dikelilingi kebahagiaan, kesehatan, dan senyum manis yang selalu mekar. Makasi udah lahir dan hadir di hidup aku. Happy birthday sayanggg, i love you! 🫶❤️
+                Sekali lagi selamat ulang tahun awaaa cantikkk! Terimakasih sudah menjadi kuat selama ini walaupun awalnya dikuat-kuatin aja, dan selanjutnya harus selalu kuat, ceria, dan bahagia yaa!! Semoga harimu selalu penuh berkah, senyum manis, dan cinta. Aamiin 🌷✨
               </p>
               
               <div style={{
@@ -227,7 +237,7 @@ export default function FlowerScreen({ onRestart }) {
                 color: '#1e40af',
                 lineHeight: 1.35,
               }}>
-                Selamat Ulang Tahun Ke-15, Felicia 🌸✨
+                Selamat Ulang Tahun Ke-15, Niswaa 🌸✨
               </div>
             </div>
 

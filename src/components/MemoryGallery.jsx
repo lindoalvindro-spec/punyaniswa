@@ -9,13 +9,16 @@ export default function MemoryGallery({ onNext }) {
   const containerRef = useRef(null);
 
   const exhibits = [
-    { src: '/felicia 1.jpeg', tag: 'EXHIBIT #01', title: 'Beautiful Radiance 🌟' },
-    { src: '/felicia 2.jpeg', tag: 'EXHIBIT #02', title: 'Sweet Smile ✨' },
-    { src: '/felicia 3.jpeg', tag: 'EXHIBIT #03', title: 'Cute & Joyful 🌸' },
-    { src: '/felicia 4.jpeg', tag: 'EXHIBIT #04', title: 'Warm Atmosphere ☀️' },
-    { src: '/felicia 5.jpeg', tag: 'EXHIBIT #05', title: 'Precious Moments 💎' },
-    { src: '/felicia 6.jpeg', tag: 'EXHIBIT #06', title: 'Sweet Memories 💖' },
-    { src: '/felicia 7.jpeg', tag: 'EXHIBIT #07', title: 'Favorite View 🌺' },
+    { src: '/niswa 1.jpeg', tag: 'EXHIBIT #01', title: 'Beautiful Radiance 🌟' },
+    { src: '/niswa 2.jpeg', tag: 'EXHIBIT #02', title: 'Sweet Smile ✨' },
+    { src: '/niswa 3.jpeg', tag: 'EXHIBIT #03', title: 'Cute & Joyful 🌸' },
+    { src: '/niswa 4.jpeg', tag: 'EXHIBIT #04', title: 'Warm & Lovely ☀️' },
+    { src: '/niswa 5.jpeg', tag: 'EXHIBIT #05', title: 'Precious Moments 💎' },
+    { src: '/niswa 6.jpeg', tag: 'EXHIBIT #06', title: 'Sweet Memories 💖' },
+    { src: '/niswa 7.jpeg', tag: 'EXHIBIT #07', title: 'Favorite Glow 🌺' },
+    { src: '/niswa 8.jpeg', tag: 'EXHIBIT #08', title: 'Cherished Times 🌷' },
+    { src: '/niswa 9.jpeg', tag: 'EXHIBIT #09', title: 'Charming Awaa 💫' },
+    { src: '/niswa 10.jpeg', tag: 'EXHIBIT #10', title: 'Forever Special 🌿' },
   ];
 
   useEffect(() => {
@@ -116,7 +119,7 @@ export default function MemoryGallery({ onNext }) {
           fontFamily: 'var(--font-display)', fontSize: '2.2rem', color: '#1e40af',
           lineHeight: 1.15, marginBottom: 6, letterSpacing: '-0.5px'
         }}>
-          Galeri Foto Felicia 🌸✨
+          Galeri Foto Niswaa 🌸✨
         </h1>
       </div>
 
@@ -162,7 +165,7 @@ export default function MemoryGallery({ onNext }) {
               width: '100%', height: '100%', objectFit: 'cover',
               transformOrigin: 'center center'
             }}
-            onError={(e) => { e.target.src = '/felicia 1.jpeg'; }}
+            onError={(e) => { e.target.src = '/niswa 1.jpeg'; }}
           />
 
           {/* Lightbox Inspect Trigger */}
